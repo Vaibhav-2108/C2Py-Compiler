@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>C to Python Transpiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>C → Python Transpiler</h1>
+
+<div class="editor-container">
+
+<div class="editor">
+<h3>C Input</h3>
+<textarea id="cInput" placeholder="Enter C code here..."></textarea>
+</div>
+
+<div class="editor">
+<h3>Python Output</h3>
+<textarea id="pyOutput" readonly></textarea>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="transformCode()">Transform</button>
+
+<button onclick="clearFields()">Clear</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
