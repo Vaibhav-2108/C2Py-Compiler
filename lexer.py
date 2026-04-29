@@ -16,7 +16,11 @@ class Token:
 TOKEN_SPECIFICATION = [
     ('INCREMENT', r'\+\+'),
     ('DECREMENT', r'--'),
+    ('LE', r'<='),         
+    ('GE', r'>='),
     ('EQ', r'=='),
+    ('AND', r'&&'),
+    ('OR', r'\|\|'),
     ('NUMBER', r'\d+(\.\d+)?'),
     ('STRING',   r'"[^"]*"'),
     ('ID',       r'[A-Za-z_]\w*'),
@@ -84,7 +88,7 @@ def tokenize(code):
         elif kind == 'STRING':
             tokens.append(Token('STRING', value, line_num))
 
-        elif kind in ('INCREMENT','DECREMENT','EQ','PLUS','MINUS','MUL','DIV','ASSIGN','GT','LT'):
+        elif kind in ('INCREMENT','DECREMENT','EQ','LE','GE','AND','OR','PLUS','MINUS','MUL','DIV','ASSIGN','GT','LT'):
             tokens.append(Token(kind, value, line_num))
 
         elif kind in ('LPAREN','RPAREN','LBRACE','RBRACE','SEMICOLON','COMMA'):
@@ -111,10 +115,10 @@ def tokenize(code):
 if __name__ == "__main__":
 
     code = """
-    int a = 5;
-    if(a > 3){
-        printf("Hello");
-    }
+        for(int i=0;i<=10;i++)
+        {
+            printf("hello world");
+        }    
     """
 
     tokens = tokenize(code)

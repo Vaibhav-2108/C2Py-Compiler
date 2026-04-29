@@ -61,9 +61,9 @@ class PrintStatement(ASTNode):
         
 # Input Statement
 class ScanStatement(ASTNode):
-    def __init__(self, format_specifier, variable):
+    def __init__(self, format_specifier, variables):
         self.format_specifier = format_specifier
-        self.variable = variable
+        self.variables = variables
 
 
 # Binary Operation Node

@@ -24,17 +24,16 @@ if __name__ == "__main__":
     # Example C code
     c_code = """
     #include<stdio.h>
-    int main()
+int main()
+{
+    printf("hello world");
+    scanf("%d",&a);
+    for(int i=0;i<10;i=i+2)
     {
-        int x=10;
-        int a=add(3,2);
-        printf("%f",a);
+        printf("HELLO");
     }
 
-    float add(int x, int y)
-    {
-    return (x+y);
-    }
+}
     """
 
     print("Input C Code:\n")
